@@ -238,7 +238,7 @@
     "@types/vscode": "1.125",
     "@vscode/test-electron": "^3.1.0",
     "esbuild": "^0.28.1",
-    "glob": "^13.0.6",
+    "glob": "^15.0.0",
     "mocha": "^12.0.0",
     "tree-sitter-cli": "^0.21.0",
     "tree-sitter-satysfi": "github:pickoba/tree-sitter-satysfi#satysfi-workshop",
