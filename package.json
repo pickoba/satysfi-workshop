@@ -232,14 +232,14 @@
     "test": "node ./out/test/runTest.js"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.2",
+    "@biomejs/biome": "2.6.12",
     "@types/mocha": "^10.0.10",
-    "@types/node": "^22.16.0",
+    "@types/node": "^22.20.8",
     "@types/vscode": "1.125",
     "@vscode/test-electron": "^3.1.0",
-    "esbuild": "^0.28.1",
-    "glob": "^15.0.0",
-    "mocha": "^12.0.0",
+    "esbuild": "^0.28.2",
+    "glob": "^15.0.17",
+    "mocha": "^12.0.3",
     "tree-sitter-cli": "^0.21.0",
     "tree-sitter-satysfi": "github:pickoba/tree-sitter-satysfi#satysfi-workshop",
     "typescript": "^5.9.3"
@@ -247,6 +247,6 @@
   "dependencies": {
     "vscode-languageclient": "^9.0.1",
     "web-tree-sitter": "^0.21.0",
-    "zod": "^4.6.6"
+    "zod": "^4.6.7"
   }
 }
