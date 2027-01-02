@@ -1,9 +1,10 @@
 {
   "compilerOptions": {
     "module": "commonjs",
-    "target": "es6",
+    "target": "es2022",
     "outDir": "out",
-    "lib": ["es6"],
+    "lib": ["es2022"],
+    "types": ["node", "mocha"],
     "sourceMap": true,
     "rootDir": "src",
     "esModuleInterop": true,
